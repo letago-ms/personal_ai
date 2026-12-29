@@ -253,3 +253,70 @@ Traceback (most recent call last):
   File "c:\personal_ai\greeting.py", line 71, in speak
     import pyttsx3
 ModuleNotFoundError: No module named 'pyttsx3'
+2026-12-29 23:21:24,338 WARNING Battery status unavailable: battery unavailable
+2026-12-29 23:28:01,729 WARNING Battery status unavailable: battery unavailable
+2026-12-29 23:28:50,671 WARNING System status unavailable: No module named 'psutil'
+2026-12-29 23:28:51,796 WARNING Online voice unavailable; using Windows voice: No module named 'edge_tts'
+2026-12-29 23:28:51,797 ERROR Speech failed
+Traceback (most recent call last):
+  File "c:\personal_ai\greeting.py", line 205, in speak
+    import edge_tts
+ModuleNotFoundError: No module named 'edge_tts'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "c:\personal_ai\greeting.py", line 304, in speech_worker
+    self.speech.speak(text)
+    ~~~~~~~~~~~~~~~~~^^^^^^
+  File "c:\personal_ai\greeting.py", line 221, in speak
+    import pyttsx3
+ModuleNotFoundError: No module named 'pyttsx3'
+2026-12-29 23:28:58,061 WARNING Online voice unavailable; using Windows voice: No module named 'edge_tts'
+2026-12-29 23:28:58,062 ERROR Speech failed
+Traceback (most recent call last):
+  File "c:\personal_ai\greeting.py", line 205, in speak
+    import edge_tts
+ModuleNotFoundError: No module named 'edge_tts'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "c:\personal_ai\greeting.py", line 304, in speech_worker
+    self.speech.speak(text)
+    ~~~~~~~~~~~~~~~~~^^^^^^
+  File "c:\personal_ai\greeting.py", line 221, in speak
+    import pyttsx3
+ModuleNotFoundError: No module named 'pyttsx3'
+2026-12-29 23:29:14,218 WARNING Online voice unavailable; using Windows voice: No module named 'edge_tts'
+2026-12-29 23:29:14,224 ERROR Speech failed
+Traceback (most recent call last):
+  File "c:\personal_ai\greeting.py", line 205, in speak
+    import edge_tts
+ModuleNotFoundError: No module named 'edge_tts'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "c:\personal_ai\greeting.py", line 304, in speech_worker
+    self.speech.speak(text)
+    ~~~~~~~~~~~~~~~~~^^^^^^
+  File "c:\personal_ai\greeting.py", line 221, in speak
+    import pyttsx3
+ModuleNotFoundError: No module named 'pyttsx3'
+2026-12-29 23:29:37,190 WARNING Online voice unavailable; using Windows voice: No module named 'edge_tts'
+2026-12-29 23:29:37,192 ERROR Speech failed
+Traceback (most recent call last):
+  File "c:\personal_ai\greeting.py", line 205, in speak
+    import edge_tts
+ModuleNotFoundError: No module named 'edge_tts'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "c:\personal_ai\greeting.py", line 304, in speech_worker
+    self.speech.speak(text)
+    ~~~~~~~~~~~~~~~~~^^^^^^
+  File "c:\personal_ai\greeting.py", line 221, in speak
+    import pyttsx3
+ModuleNotFoundError: No module named 'pyttsx3'

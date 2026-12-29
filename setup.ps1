@@ -20,4 +20,9 @@ $settings  = New-ScheduledTaskSettingsSet -AllowStartIfOnBatteries -DontStopIfGo
 Register-ScheduledTask -TaskName "Jarvis" -Action $action -Trigger $logon, $unlock `
     -Principal $principal -Settings $settings -Force
 
-Write-Host "Done. Test it with:  python `"$script`" --test"
+$voiceAction = New-ScheduledTaskAction -Execute $pythonw -Argument "`"$script`" --listen" -WorkingDirectory $PSScriptRoot
+Register-ScheduledTask -TaskName "Jarvis Voice" -Action $voiceAction -Trigger $logon `
+    -Principal $principal -Settings $settings -Force
+
+Write-Host "Done. Jarvis listens for the allowlisted voice commands while you are signed in."
+Write-Host "Test the briefing with:  python `"$script`""
