@@ -1,0 +1,187 @@
+2026-12-29 21:39:03,762 Battery: No module named 'psutil'
+2026-12-29 21:39:03,763 Online voice: No module named 'edge_tts'
+2026-12-29 21:39:03,763 Briefing failed
+Traceback (most recent call last):
+  File "c:\personal_ai\greeting.py", line 61, in speak
+    import edge_tts
+ModuleNotFoundError: No module named 'edge_tts'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "c:\personal_ai\greeting.py", line 78, in <module>
+    speak(briefing())
+    ~~~~~^^^^^^^^^^^^
+  File "c:\personal_ai\greeting.py", line 71, in speak
+    import pyttsx3
+ModuleNotFoundError: No module named 'pyttsx3'
+2026-12-29 21:39:42,092 Battery: No module named 'psutil'
+2026-12-29 21:39:42,093 Online voice: No module named 'edge_tts'
+2026-12-29 21:39:42,093 Briefing failed
+Traceback (most recent call last):
+  File "c:\personal_ai\greeting.py", line 61, in speak
+    import edge_tts
+ModuleNotFoundError: No module named 'edge_tts'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "c:\personal_ai\greeting.py", line 78, in <module>
+    speak(briefing())
+    ~~~~~^^^^^^^^^^^^
+  File "c:\personal_ai\greeting.py", line 71, in speak
+    import pyttsx3
+ModuleNotFoundError: No module named 'pyttsx3'
+2026-12-29 21:44:29,367 Battery: No module named 'psutil'
+2026-12-29 21:44:29,367 Online voice: No module named 'edge_tts'
+2026-12-29 21:44:29,367 Briefing failed
+Traceback (most recent call last):
+  File "c:\personal_ai\greeting.py", line 61, in speak
+    import edge_tts
+ModuleNotFoundError: No module named 'edge_tts'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "c:\personal_ai\greeting.py", line 78, in <module>
+    speak(briefing())
+    ~~~~~^^^^^^^^^^^^
+  File "c:\personal_ai\greeting.py", line 71, in speak
+    import pyttsx3
+ModuleNotFoundError: No module named 'pyttsx3'
+2026-12-29 21:46:56,512 Battery: No module named 'psutil'
+2026-12-29 21:46:56,513 Online voice: No module named 'edge_tts'
+2026-12-29 21:46:56,513 Briefing failed
+Traceback (most recent call last):
+  File "C:\personal_ai\greeting.py", line 61, in speak
+    import edge_tts
+ModuleNotFoundError: No module named 'edge_tts'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\personal_ai\greeting.py", line 78, in <module>
+    speak(briefing())
+    ~~~~~^^^^^^^^^^^^
+  File "C:\personal_ai\greeting.py", line 71, in speak
+    import pyttsx3
+ModuleNotFoundError: No module named 'pyttsx3'
+2026-12-29 21:52:10,742 Battery: No module named 'psutil'
+2026-12-29 21:52:10,743 Online voice: No module named 'edge_tts'
+2026-12-29 21:52:10,744 Briefing failed
+Traceback (most recent call last):
+  File "c:\personal_ai\greeting.py", line 61, in speak
+    import edge_tts
+ModuleNotFoundError: No module named 'edge_tts'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "c:\personal_ai\greeting.py", line 78, in <module>
+    speak(briefing())
+    ~~~~~^^^^^^^^^^^^
+  File "c:\personal_ai\greeting.py", line 71, in speak
+    import pyttsx3
+ModuleNotFoundError: No module named 'pyttsx3'
+2026-12-29 21:56:29,289 Battery: No module named 'psutil'
+2026-12-29 21:56:29,290 Online voice: No module named 'edge_tts'
+2026-12-29 21:56:29,291 Briefing failed
+Traceback (most recent call last):
+  File "c:\personal_ai\greeting.py", line 61, in speak
+    import edge_tts
+ModuleNotFoundError: No module named 'edge_tts'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "c:\personal_ai\greeting.py", line 78, in <module>
+    speak(briefing())
+    ~~~~~^^^^^^^^^^^^
+  File "c:\personal_ai\greeting.py", line 71, in speak
+    import pyttsx3
+ModuleNotFoundError: No module named 'pyttsx3'
+2026-12-29 21:56:34,988 Battery: No module named 'psutil'
+2026-12-29 21:56:34,989 Online voice: No module named 'edge_tts'
+2026-12-29 21:56:34,990 Briefing failed
+Traceback (most recent call last):
+  File "C:\personal_ai\greeting.py", line 61, in speak
+    import edge_tts
+ModuleNotFoundError: No module named 'edge_tts'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\personal_ai\greeting.py", line 78, in <module>
+    speak(briefing())
+    ~~~~~^^^^^^^^^^^^
+  File "C:\personal_ai\greeting.py", line 71, in speak
+    import pyttsx3
+ModuleNotFoundError: No module named 'pyttsx3'
+2026-12-29 21:58:50,653 Battery: No module named 'psutil'
+2026-12-29 21:58:50,654 Online voice: No module named 'edge_tts'
+2026-12-29 21:58:50,655 Briefing failed
+Traceback (most recent call last):
+  File "c:\personal_ai\greeting.py", line 61, in speak
+    import edge_tts
+ModuleNotFoundError: No module named 'edge_tts'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "c:\personal_ai\greeting.py", line 78, in <module>
+    speak(briefing())
+    ~~~~~^^^^^^^^^^^^
+  File "c:\personal_ai\greeting.py", line 71, in speak
+    import pyttsx3
+ModuleNotFoundError: No module named 'pyttsx3'
+2026-12-29 22:02:41,638 Battery: No module named 'psutil'
+2026-12-29 22:02:41,639 Online voice: No module named 'edge_tts'
+2026-12-29 22:02:41,639 Briefing failed
+Traceback (most recent call last):
+  File "c:\personal_ai\greeting.py", line 61, in speak
+    import edge_tts
+ModuleNotFoundError: No module named 'edge_tts'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "c:\personal_ai\greeting.py", line 78, in <module>
+    speak(briefing())
+    ~~~~~^^^^^^^^^^^^
+  File "c:\personal_ai\greeting.py", line 71, in speak
+    import pyttsx3
+ModuleNotFoundError: No module named 'pyttsx3'
+2026-12-29 22:24:35,426 Battery: No module named 'psutil'
+2026-12-29 22:24:35,427 Online voice: No module named 'edge_tts'
+2026-12-29 22:24:35,428 Briefing failed
+Traceback (most recent call last):
+  File "C:\personal_ai\greeting.py", line 61, in speak
+    import edge_tts
+ModuleNotFoundError: No module named 'edge_tts'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\personal_ai\greeting.py", line 78, in <module>
+    speak(briefing())
+    ~~~~~^^^^^^^^^^^^
+  File "C:\personal_ai\greeting.py", line 71, in speak
+    import pyttsx3
+ModuleNotFoundError: No module named 'pyttsx3'
+2026-12-29 22:25:19,291 Battery: No module named 'psutil'
+2026-12-29 22:25:19,291 Online voice: No module named 'edge_tts'
+2026-12-29 22:25:19,292 Briefing failed
+Traceback (most recent call last):
+  File "c:\personal_ai\greeting.py", line 61, in speak
+    import edge_tts
+ModuleNotFoundError: No module named 'edge_tts'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "c:\personal_ai\greeting.py", line 78, in <module>
+    speak(briefing())
+    ~~~~~^^^^^^^^^^^^
+  File "c:\personal_ai\greeting.py", line 71, in speak
+    import pyttsx3
+ModuleNotFoundError: No module named 'pyttsx3'
